@@ -1,0 +1,1 @@
+DieselCairn documents project scope and evidence. The current adapter prototypes are not vehicle-ready; no live write path or vehicle compatibility is validated. See [Project Status](Project-Status) and the [graphical field guide](https://noktirnal42.github.io/DieselCairn/).
